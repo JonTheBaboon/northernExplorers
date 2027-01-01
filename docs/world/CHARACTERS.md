@@ -1,9 +1,9 @@
-# Karaktärer
+# Characters
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vilken roll har karaktären?
-- Vad vill den uppnå?
-- Hur påverkas relationen av spelarens val?
+- What role does the character play?
+- What do they want to achieve?
+- How do the player's choices affect the relationship?

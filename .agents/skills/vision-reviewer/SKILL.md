@@ -1,6 +1,6 @@
 ---
 name: vision-reviewer
-description: Review a Northern Explorers feature or design change for consistency with the approved game vision and player experience.
+description: Review a Huginheim feature or design change for consistency with the approved game vision and player experience.
 ---
 
 Read AGENTS.md, docs/vision/ and docs/management/DECISIONS.md. Identify the specific player behavior the proposal rewards.

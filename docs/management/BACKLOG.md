@@ -1,9 +1,9 @@
-# Uppgifter
+# Backlog
 
-| ID | Status | Uppgift | Klart när |
+| ID | Status | Task | Completion criteria |
 | --- | --- | --- | --- |
-| NE-001 | Review | Projektgrund | Projektkartan fungerar, skills är validerade och beslutsmodellen kan läsas utan chatthistorik. |
-| NE-002 | Draft | Samla spelidén i Game Vision | Ägaren känner igen sin idé i texten och öppna frågor är separerade från beslut. |
-| NE-003 | Idea | Pröva designprinciperna | En konkret situation visar vad varje föreslagen princip innebär för ett spelarval. |
+| NE-001 | Review | Project foundation | The project index works, skills pass validation and the decision process is understandable without chat history. |
+| NE-002 | Draft | Capture the game concept in Game Vision | The owner recognizes their idea in the text and open questions are separate from decisions. |
+| NE-003 | Idea | Test the design pillars | A concrete situation shows how each proposed pillar affects a player choice. |
 
-Använd nästa lediga NE-nummer. Länka relevanta [beslut](DECISIONS.md) och ange hur resultatet kan kontrolleras.
+Use the next available NE number. Link relevant [decisions](DECISIONS.md) and describe how to verify the result.

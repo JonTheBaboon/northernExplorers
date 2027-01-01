@@ -1,9 +1,9 @@
-# Spelmekanik
+# Game mechanics
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- När kan spelaren agera?
-- Vad förändras och vilka gränsfall finns?
-- Vilket experiment prövar mekaniken?
+- When can the player act?
+- What changes, and what edge cases exist?
+- What experiment would test the mechanic?

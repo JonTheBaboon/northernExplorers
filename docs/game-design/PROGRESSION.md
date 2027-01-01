@@ -1,9 +1,9 @@
 # Progression
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Hur förändras spelarens möjligheter över tid?
-- Vad lär sig spelaren?
-- Hur påverkar ett bakslag fortsättningen?
+- How do the player's options change over time?
+- What does the player learn?
+- How does a setback affect what happens next?

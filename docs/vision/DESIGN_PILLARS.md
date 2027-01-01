@@ -1,9 +1,9 @@
-# Designprinciper
+# Design pillars
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vilken princip ska vägleda återkommande designval?
-- Vilket konkret val stödjer den?
-- När skulle den få oss att avstå från en funktion?
+- Which principle should guide recurring design decisions?
+- What concrete choice does it support?
+- When would it lead us to drop a feature?

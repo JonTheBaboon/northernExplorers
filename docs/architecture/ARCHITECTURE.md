@@ -1,9 +1,9 @@
-# Arkitektur
+# Architecture
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vilka bekräftade krav styr systemgränserna?
-- Vem äger tillstånd och hur flödar data?
-- Hur kan varje gräns testas?
+- Which confirmed requirements determine system boundaries?
+- Who owns state, and how does data flow?
+- How can we test each boundary?

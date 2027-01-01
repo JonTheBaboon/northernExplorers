@@ -1,11 +1,11 @@
-# Tekniskt beslut om …
+# Technical decision on …
 
-Kopiera till en egen fil med beslutets ID och kort namn. Börja som Draft.
+Copy this template to a file named after the decision ID and a short title. Start with Draft status.
 
-- Vilket krav eller problem behöver vi lösa?
-- Vilka begränsningar är bekräftade och vilka är antaganden?
-- Hur jämförs alternativen utifrån samma kriterier?
-- Vilket alternativ rekommenderas och vad kostar det att byta senare?
-- Hur testar vi det mest osäkra antagandet?
-- Vilka konsekvenser får valet för implementation och tester?
-- Ange status, underlag för godkännande och länk till [beslutsloggen](../../management/DECISIONS.md).
+- What requirement or problem do we need to address?
+- Which constraints are confirmed and which are assumptions?
+- How do the alternatives compare against the same criteria?
+- Which option do we recommend, and what would it cost to change later?
+- How can we test the most uncertain assumption?
+- What are the implications for implementation and testing?
+- Record the status, evidence of approval and a link to the [decision log](../../management/DECISIONS.md).

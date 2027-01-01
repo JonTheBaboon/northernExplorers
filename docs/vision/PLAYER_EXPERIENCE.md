@@ -1,9 +1,9 @@
-# Spelarupplevelse
+# Player experience
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vilket ögonblick ser du framför dig?
-- Vad känner spelaren före och efter sitt val?
-- Hur märker vi i ett speltest att det fungerar?
+- What moment do you picture?
+- How does the player feel before and after the choice?
+- What would we observe in a playtest if it works?

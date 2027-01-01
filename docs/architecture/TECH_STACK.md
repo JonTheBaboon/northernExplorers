@@ -1,9 +1,9 @@
-# Teknikval
+# Technology choices
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vilka plattformar och begränsningar är bekräftade?
-- Vilka alternativ uppfyller kraven?
-- Vilka mätningar behövs före beslut?
+- Which platforms and constraints are confirmed?
+- Which options meet the requirements?
+- What measurements do we need before deciding?

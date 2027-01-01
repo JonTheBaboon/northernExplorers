@@ -1,10 +1,12 @@
-# Projektstatus
+# Huginheim project status
 
-Fas 0 pågår. **Project Management & AI Strategy** samordnar projektet. Grundstrukturen finns på grenen `docs/phase-0-foundation`.
+The approved game title is **Huginheim** ([D-005](DECISIONS.md)).
 
-- Fastställt arbetsupplägg finns i [beslutsloggen](DECISIONS.md).
-- Inga spelprinciper, plattformar eller teknikval är beslutade.
-- Nästa samtal är [Game Vision](CHATS.md). Fånga ägarens ursprungsidé innan förslag till mekanik tas fram.
-- Se [backloggen](BACKLOG.md) för aktuella uppgifter och kriterier.
+Phase 0 is underway. **Project Management & AI Strategy** coordinates the project. The foundation originated on `docs/phase-0-foundation`.
 
-Vid överlämning, ange gren eller revision, ändrade filer, verifiering och nästa öppna fråga. Uppdatera denna sida när projektets läge ändras.
+- See the [decision log](DECISIONS.md) for approved working agreements, including the language policy in D-004.
+- Design pillars, platforms and technology choices remain open.
+- The next conversation is [Game Vision](CHATS.md). Capture the owner's original idea before proposing mechanics.
+- See the [backlog](BACKLOG.md) for current tasks and acceptance criteria.
+
+For handoffs, include the branch or revision, changed files, verification and the next open question. Update this page as the project evolves.

@@ -1,9 +1,9 @@
-# Värld och historia
+# World and history
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vad är sant i världen?
-- Vad tror invånarna om historien?
-- Vad kan spelaren upptäcka själv?
+- What is true about the world?
+- What do its inhabitants believe about its history?
+- What can the player discover independently?

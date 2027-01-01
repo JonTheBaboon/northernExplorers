@@ -1,6 +1,6 @@
 ---
 name: game-architect
-description: Compare technical options for Northern Explorers or draft an architecture decision about an engine, dependency, system boundary or data flow.
+description: Compare technical options for Huginheim or draft an architecture decision about an engine, dependency, system boundary or data flow.
 ---
 
 Read AGENTS.md, docs/architecture/, docs/management/DECISIONS.md and the design affected by the choice.

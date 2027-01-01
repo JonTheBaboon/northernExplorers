@@ -1,25 +1,25 @@
-# Starta ett ämnessamtal
+# Starting a topic chat
 
-Använd samma projekt och en revision som innehåller projektgrunden. Börja med följande text och lägg till en rad från tabellen.
+Use the same project and a revision that includes the project foundation. Start with this prompt and add a line from the table.
 
-> Läs AGENTS.md och docs/management/PROJECT_STATUS.md. Följ länkarna för ditt område. Svara på svenska. Håll idéer och godkända beslut åtskilda. Utgå från att du saknar tidigare chattar.
+> Read AGENTS.md and docs/management/PROJECT_STATUS.md. Follow the links for your area. Reply in Swedish and write repository documentation in English. Keep ideas separate from approved decisions. Assume you have no prior chat history.
 
-| Chatt | Startmeddelande |
+| Chat | Opening prompt |
 | --- | --- |
-| Project Management & AI Strategy | Använd $project-manager för att sammanfatta läget, beroenden och nästa uppgift. |
-| Game Vision | Låt mig berätta min spelidé fritt. Fråga först vilken stund i spelet jag ser framför mig. Vänta med egna förslag. |
-| Game Design | Använd $game-designer för att pröva ett spelarval och hur det kan testas. |
-| World Building | Hjälp mig utforska världen och markera vilka delar av historien som är förslag. |
-| Art Direction | Hjälp mig beskriva hur bild och ljud ska stödja spelarupplevelsen. |
-| Architecture | Använd $game-architect för att identifiera vilka krav vi behöver innan vi väljer teknik. |
-| Development | Läs den aktuella uppgiften och identifiera godkänd omfattning samt hur ändringen ska testas. |
-| QA & Testing | Använd $code-reviewer för en konkret ändring. Ange hur ett eventuellt fel kan återskapas. |
-| AI & Agent Management | Granska vilka återkommande arbetsmoment som motiverar en ny skill. |
+| Project Management & AI Strategy | Use $project-manager to summarize progress, dependencies and the next task. |
+| Game Vision | Let me describe my idea freely. First ask which moment of play I picture. Hold off on suggestions. |
+| Game Design | Use $game-designer to examine a player choice and how to test it. |
+| World Building | Help me explore the world and identify which parts of its history are proposals. |
+| Art Direction | Help me describe how visuals and sound should support the player experience. |
+| Architecture | Use $game-architect to identify the requirements we need before choosing technology. |
+| Development | Read the current task and identify the approved scope and how to test the change. |
+| QA & Testing | Use $code-reviewer to review a specific change. Explain how to reproduce any issues. |
+| AI & Agent Management | Identify recurring tasks that would benefit from a new skill. |
 
-När vi har en konkret idé kan vi fråga ”Använd $vision-reviewer för att granska idén mot godkända principer”.
+Once we have a concrete idea, try “Use $vision-reviewer to assess the idea against approved design pillars.”
 
-## Byta AI-verktyg
+## Switching AI tools
 
-Dela README.md, AGENTS.md, docs/ och .agents/skills/ från samma revision. Kontrollera att den dolda katalogen följer med och att innehållet får delas. Utelämna lokala inställningar och hemligheter.
+Share README.md, AGENTS.md, docs/ and .agents/skills/ from the same revision. Check that the hidden directory is included and that you can share the material. Exclude local settings and secrets.
 
-Om verktyget saknar stöd för $-kommandon, bifoga motsvarande SKILL.md och be verktyget följa den. Bifoga även relevanta dokument om verktyget saknar filåtkomst. Testa genom att be verktyget ange nuvarande fas, ett beslutat arbetssätt och ett öppet teknikval med filhänvisningar.
+If the tool lacks support for $ commands, attach the relevant SKILL.md and ask the tool to follow it. Include the relevant documents if the tool lacks file access. Test the handoff by asking for the current phase, one approved working practice and one open technical choice with file references.

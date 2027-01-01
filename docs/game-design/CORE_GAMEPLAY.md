@@ -1,9 +1,9 @@
-# Grundspel
+# Core gameplay
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vad vill spelaren åstadkomma?
-- Vilken handling ger vilken återkoppling?
-- Vad lockar till nästa försök?
+- What is the player trying to achieve?
+- What feedback does each action produce?
+- What draws the player back for another attempt?

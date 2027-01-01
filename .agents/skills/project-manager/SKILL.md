@@ -1,6 +1,6 @@
 ---
 name: project-manager
-description: Plan Northern Explorers milestones, reconcile backlog and decisions, or prepare a handoff between project chats.
+description: Plan Huginheim milestones, reconcile backlog and decisions, or prepare a handoff between project chats.
 ---
 
 Read AGENTS.md and docs/management/{PROJECT_STATUS,ROADMAP,BACKLOG,DECISIONS}.md from the project root.

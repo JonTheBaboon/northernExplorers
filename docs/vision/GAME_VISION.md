@@ -1,9 +1,9 @@
-# Spelvision
+# Huginheim game vision
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+The game title is approved under D-005. The creative vision remains open. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Hur beskriver du spelet med egna ord?
-- Vem vill du nå och vad ska göra upplevelsen minnesvärd?
-- Vad vill du medvetet lämna utanför?
+- How would you describe the game in your own words?
+- Who is it for, and what should make it memorable?
+- What do you deliberately want to leave out?

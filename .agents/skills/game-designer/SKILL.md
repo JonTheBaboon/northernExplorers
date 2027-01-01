@@ -1,6 +1,6 @@
 ---
 name: game-designer
-description: Develop a Northern Explorers game idea, player experience, mechanic or progression proposal into a testable design.
+description: Develop a Huginheim game idea, player experience, mechanic or progression proposal into a testable design.
 ---
 
 Read AGENTS.md, docs/vision/ and relevant docs/game-design/ files from the repository root.

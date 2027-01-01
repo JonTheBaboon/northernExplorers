@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Review a Northern Explorers diff or pull request for regressions, missing tests and conflicts with approved decisions.
+description: Review a Huginheim diff or pull request for regressions, missing tests and conflicts with approved decisions.
 ---
 
 Read AGENTS.md, the task's acceptance criteria in docs/management/BACKLOG.md when available, and relevant approved decisions.

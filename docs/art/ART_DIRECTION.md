@@ -1,9 +1,9 @@
-# Bild och ljud
+# Visuals and sound
 
-Inga beslut ännu. Se [beslutsloggen](../management/DECISIONS.md).
+No decisions yet. See the [decision log](../management/DECISIONS.md).
 
-## Frågor att utforska
+## Questions to explore
 
-- Vilken stämning eftersträvas?
-- Hur samverkar ljus, form, rörelse och ljud?
-- Vilken information måste vara tydlig även utan ljud?
+- What mood are we aiming for?
+- How do light, form, movement and sound work together?
+- What information must remain clear without sound?
