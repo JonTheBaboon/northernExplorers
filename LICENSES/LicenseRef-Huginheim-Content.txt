@@ -1,0 +1,93 @@
+Huginheim Content and Fan Works License, version 1.0
+
+Copyright (c) 2026-2027 Jon Söråker. All rights reserved except as expressly
+permitted below.
+
+1. Scope
+
+This license applies to the original, publicly released and copyright-protected
+creative content of the Huginheim world owned by Jon Söråker (the Licensor),
+including its lore, stories, dialogue, fictional characters, original maps and
+other creative material expressly covered by this license. This is the Licensed
+Content. It also applies to the covered creative content in project documents.
+Software licensed under the MIT License and third-party material are governed by
+their respective licenses. Unreleased or confidential material is excluded.
+
+2. Permission for personal use and non-commercial fan works
+
+Subject to these terms, the Licensor grants everyone a worldwide, royalty-free,
+non-exclusive license to:
+
+- Use the Licensed Content for personal, non-commercial enjoyment, including
+  playing an authorized copy of a game containing the Licensed Content.
+- Create, reproduce, adapt, display and distribute non-commercial fan works and
+  game modifications based on the Licensed Content, such as fan fiction, fan
+  art, unofficial maps, campaigns and mods, including the portions and
+  adaptations of the Licensed Content reasonably necessary for those works.
+
+Fan works and mods may be shared freely with the public under these conditions.
+Recipients may use the underlying Licensed Content under this license directly
+from the Licensor. No sublicensing of the Licensed Content is granted.
+
+3. Non-commercial use
+
+Non-commercial use means use that is neither primarily intended for nor directed
+toward commercial advantage or monetary compensation. A fan work or mod may not
+be sold, rented, offered through paid access or subscriptions, monetized through
+advertising or sponsorship, or otherwise exploited for commercial gain without
+separate written permission from the Licensor. Donations or crowdfunding tied to
+access to the work, features, rewards or paid development of the work require
+separate written permission. Independent, genuinely voluntary donations that give
+no access, benefit or other consideration and do not fund the commercial
+exploitation of the work do not by themselves make a use commercial.
+
+4. Attribution and identification
+
+When publicly sharing a fan work or mod, you must provide reasonably visible
+credit to Jon Söråker as the creator of the original Huginheim world, include
+this license or a link to it, and identify the work as an unofficial fan work or
+mod. You must make it clear that any adaptations or changes are your own and
+must not imply that the Licensor has endorsed, approved or published your work.
+Preserve any applicable copyright notices included with the Licensed Content.
+
+Suggested credit:
+"Based on the Huginheim world by Jon Söråker. Unofficial non-commercial fan
+work. Original content used under the Huginheim Content and Fan Works License."
+
+5. Reserved rights
+
+All commercial rights in the Licensed Content are reserved to the Licensor.
+Commercial games, books, adaptations, merchandise, paid mods and other
+commercial uses of the Licensed Content require separate written permission.
+This license permits sharing the fan works and mods described in section 2.
+Redistribution of the original story collection, game content or extracted
+asset libraries as standalone copies, compilations or substitutes for the
+original product requires separate permission.
+
+No trademark license is granted. Descriptive reference to Huginheim solely to
+identify the source of a fan work is permitted to the extent the Licensor may
+lawfully authorize it. Official logos and branding may be used only when
+separately permitted or as otherwise allowed by applicable law.
+
+Fan creators retain rights in their own original contributions to the extent
+that those contributions are protected by applicable law. This license does not
+transfer those rights to the Licensor or transfer ownership of the Licensed
+Content to fan creators. Any rights in the underlying Licensed Content remain
+with the Licensor.
+
+6. Compliance
+
+The granted permissions continue for as long as you comply with this license.
+If you violate its conditions, your permissions terminate. The Licensor may
+reinstate them in writing. The Licensor may publish different licensing terms
+for future releases of the Licensed Content; compliant use of content already
+licensed under this version remains permitted.
+
+7. Other rights and applicable law
+
+This license grants permissions only to the extent of the Licensor's rights. It
+does not restrict rights arising from copyright exceptions, limitations or the
+public domain, and does not grant rights in third-party material or waive any
+mandatory moral rights. Obtain any additional permissions needed for your own
+work. If a provision cannot be enforced under applicable law, the remaining
+provisions continue to apply to the extent permitted by that law.
